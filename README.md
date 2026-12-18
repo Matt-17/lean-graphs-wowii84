@@ -1,4 +1,11 @@
-# WOWII Conjecture 84 in about 500 lines of Lean
+# WOWII Conjecture 84, a shorter Lean proof (an exercise)
+
+**This is an exercise, and the proof idea is not ours.** The conjecture was already solved, and
+[formal-conjectures pull request 8494](https://github.com/google-deepmind/formal-conjectures/pull/8494)
+by GitHub user JimmyHungX already contains a complete Lean proof. Its argument builds on
+S. Fajtlowicz (1988). The first proof of the conjecture is due to J. J. Gebendorfer.
+We rewrote the Lean proof of pull request 8494 as an exercise. The result is a small improvement:
+the same argument in about half the lines. See [Credit](#credit).
 
 A complete Lean 4 / Mathlib proof of Conjecture 84 from E. DeLaViña's
 *Written on the Wall II* (conjectures of Graffiti.pc). The proof contains no `sorry`:
@@ -27,11 +34,13 @@ The mathematics is not new here.
   [ProblemHunter/wowii84-lean](https://github.com/ProblemHunter/wowii84-lean) formalized that
   proof.
 - This repository follows a different argument, from
-  [formal-conjectures pull request 8494](https://github.com/google-deepmind/formal-conjectures/pull/8494).
+  [formal-conjectures pull request 8494](https://github.com/google-deepmind/formal-conjectures/pull/8494)
+  by GitHub user JimmyHungX, which already contains a complete Lean proof.
   That argument builds on S. Fajtlowicz, *A characterization of radius-critical graphs*,
   J. Graph Theory 12 (1988), 529–532.
 
-What this repository adds is a shorter formal proof of the same result.
+The only thing this repository adds is a shorter formal proof of the same argument, a small
+improvement made as an exercise.
 
 | Formalization | Lines | Lines of code |
 | --- | --- | --- |
