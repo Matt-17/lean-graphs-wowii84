@@ -1,0 +1,19 @@
+name = "wowii84_short"
+defaultTargets = ["Wowii84"]
+
+[leanOptions]
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "formal_conjectures"
+git = "https://github.com/google-deepmind/formal-conjectures"
+rev = "cd7eb4d653bce6ebc93280bd447895372ae17fc3"
+
+# The proof.
+[[lean_lib]]
+name = "Wowii84"
+
+# Optional: compares the theorem with the unchanged upstream statement.
+[[lean_lib]]
+name = "Check"
